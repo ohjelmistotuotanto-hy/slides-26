@@ -366,18 +366,6 @@ def todo_creation():
 
 ![](./images/safe-roolit-2.png){ width=420 }
 
-# PI, backlogit ja PI planning
-
-![](./images/safe-backlog-2.png){ width=420 }
-
-# PI, backlogit ja PI planning
-
-![](./images/safe-backlog-3.png){ width=420 }
-
-# PI, backlogit ja PI planning
-
-![](./images/safe-backlog-4.png){ width=420 }
-
 # LeSS
 
 ![](../ohjelmistotuotanto-hy.github.io/images/5-6.png){ width=430 }
