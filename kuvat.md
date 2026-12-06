@@ -193,7 +193,7 @@ Winston W. Royce: Management of the development of Large Software, 1970
 
 ![](images/robot1.png){ width=400 }
 
-# Deployment pipeline
+# CI/CD-pipeline
 
 - Vaiheet, joiden läpikäymistä edellytetään, jotta commitattu koodi saadaan siirrettyä staging/tuotantoympäristöön
 
